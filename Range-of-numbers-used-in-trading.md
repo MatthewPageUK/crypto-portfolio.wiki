@@ -18,3 +18,8 @@ NewCoin price £0.00001
 ## Balance
 
 ?
+
+## Resources
+
+https://docs.ethers.io/v5/api/utils/display-logic/#:~:text=Examples%3A,ether%20represents%201018%20wei)
+
